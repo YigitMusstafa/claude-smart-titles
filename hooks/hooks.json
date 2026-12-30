@@ -1,0 +1,11 @@
+{
+  "description": "Asks Claude to title the session, checks for a topic change every few messages, and applies the title.",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/title.js\" hook", "timeout": 10 }] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/title.js\" hook", "timeout": 10 }] }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "smart-titles",
+  "version": "1.0.0",
+  "description": "Names each Claude Code session after the work in it, and adds \"+ new topic\" when the subject changes.",
+  "author": { "name": "Mustafa Yiğit Emet", "url": "https://github.com/YigitMusstafa" },
+  "homepage": "https://github.com/YigitMusstafa/claude-smart-titles",
+  "repository": "https://github.com/YigitMusstafa/claude-smart-titles",
+  "license": "MIT",
+  "keywords": ["session", "title", "rename", "resume", "hooks"]
+}

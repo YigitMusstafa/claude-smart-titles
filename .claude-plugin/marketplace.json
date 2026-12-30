@@ -1,0 +1,12 @@
+{
+  "name": "yigitmusstafa",
+  "owner": { "name": "Mustafa Yiğit Emet", "url": "https://github.com/YigitMusstafa" },
+  "description": "Claude Code plugins by YigitMusstafa.",
+  "plugins": [
+    {
+      "name": "smart-titles",
+      "source": "./",
+      "description": "Names each Claude Code session after the work in it, and adds \"+ new topic\" when the subject changes."
+    }
+  ]
+}
